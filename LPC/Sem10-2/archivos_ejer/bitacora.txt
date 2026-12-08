@@ -1,0 +1,9 @@
+SW303
+,Lenguaje de Programacion I
+,12
+FB305
+,Estadistica y Probabilidades
+,11
+BFI01
+,Fisica I
+,10

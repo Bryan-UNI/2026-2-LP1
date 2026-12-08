@@ -25,7 +25,7 @@ int main(void) {
         printf("Ingrese la cadena %d: ", i+1);
         fgets(buffer, BUFFER_SIZE, stdin);
 
-        size_t len = strlen(buffer)
+        size_t len = strlen(buffer);
         if(len>0 && buffer[len-1] == '\n'){
             buffer[len-1] = '\0';
             len--;
